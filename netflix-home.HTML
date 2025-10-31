@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NETFLIX</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-dark">
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img
+              src="Netflix-assets/assets/netflix_logo.png"
+              alt="Logo"
+              height="50"
+            />
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Tv-Shows</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Movies</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Recently Added</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">My List</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">KIDS</a>
+              </li>
+              <li class="nav-item row">
+                <a class="nav-link col-11 ps-3" href="#"
+                  ><img
+                    src="Netflix-assets/assets/avatar.png"
+                    alt=""
+                    height="40px"
+                    class="rounded-2 pe-2"
+                  />Account
+                </a>
+
+                <a
+                  class="bi bi-bell-fill col-1 align-self-center pe-1"
+                  href="#"
+                ></a>
+              </li>
+              <li class="nav-item">
+                <form class="row justify-content-between">
+                  <div class="col-6">
+                    <input
+                      class="form-control mr-sm-2"
+                      type="search"
+                      placeholder="Search"
+                      aria-label="Search"
+                    />
+                  </div>
+                  <button
+                    class="btn btn-outline-danger my-2 my-sm-0 col-1 me-3"
+                    type="submit"
+                  >
+                    Search
+                  </button>
+                </form>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="text-light mb-5">
+      <section class="row">
+        <div class="col-3 ms-3">
+          <h1 class="mb-3">Tv Shows</h1>
+        </div>
+        <div class="dropdown col-4 align-self-center">
+          <button
+            class="btn btn-outline-light bg-black text-light dropdown-toggle mb-3 px-5"
+            type="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Generi
+          </button>
+          <ul class="dropdown-menu text-center">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Crime</a></li>
+            <li><a class="dropdown-item" href="#">Horror</a></li>
+          </ul>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h2 class="text-center mt-3 mb-3">Trending Now</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div id="carouselExampleIndicators" class="carousel slide col-10">
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="3"
+                aria-label="Slide 4"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators"
+                data-bs-slide-to="4"
+                aria-label="Slide 5"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="Netflix-assets/assets/media/media0.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media1.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media10.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media11.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media12.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselExampleIndicators"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h2 class="text-center mt-3 mb-3">Watch It Again</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div id="carouselExampleIndicators2" class="carousel slide col-10">
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators2"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators2"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators2"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators2"
+                data-bs-slide-to="3"
+                aria-label="Slide 4"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators2"
+                data-bs-slide-to="4"
+                aria-label="Slide 5"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="Netflix-assets/assets/media/media13.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media14.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media15.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media16.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media17.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselExampleIndicators2"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselExampleIndicators2"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section>
+        <div>
+          <h2 class="text-center mt-3 mb-3">New Releases</h2>
+        </div>
+        <div class="row justify-content-center">
+          <div id="carouselExampleIndicators3" class="carousel slide col-10">
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators3"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators3"
+                data-bs-slide-to="1"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators3"
+                data-bs-slide-to="2"
+                aria-label="Slide 3"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators3"
+                data-bs-slide-to="3"
+                aria-label="Slide 4"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselExampleIndicators3"
+                data-bs-slide-to="4"
+                aria-label="Slide 5"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img
+                  src="Netflix-assets/assets/media/media18.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media19.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media20.jpg"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media21.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="Netflix-assets/assets/media/media22.webp"
+                  class="d-block w-100"
+                  alt="..."
+                />
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselExampleIndicators3"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselExampleIndicators3"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="row justify-content-center mt-5">
+      <section class="col-8">
+        <div class="mb-3">
+          <a href="#" class="bi bi-facebook fs-2 me-2"></a>
+          <a href="#" class="bi bi-instagram fs-2 me-2"></a>
+          <a href="#" class="bi bi-twitter fs-2 me-2"></a>
+          <a href="#" class="bi bi-youtube fs-2 me-2"></a>
+        </div>
+        <div class="row">
+          <a href="#" class="text-secondary text-decoration-none col-6"
+            >Audio And Subtitles</a
+          >
+          <a href="#" class="text-secondary text-decoration-none ps-5 col-6"
+            >Audio Description</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6"
+            >Help Center</a
+          >
+          <a href="#" class="text-secondary text-decoration-none ps-5 col-6"
+            >Gift cards</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6"
+            >Media Center</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6 ps-5"
+            >Investor Relation</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6">Jobs</a>
+          <a href="#" class="text-secondary text-decoration-none col-6 ps-5"
+            >Terms Of Use</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6"
+            >Privacy</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6 ps-5"
+            >Legal notices</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6"
+            >Cookie Preferences</a
+          >
+          <a href="#" class="text-secondary text-decoration-none col-6 ps-5"
+            >Corporate Information</a
+          >
+          <a href="#" class="text-secondary mb-2 text-decoration-none col-12"
+            >Contact Us</a
+          >
+          <a href="#" class="btn btn-outline-secondary ms-2 mb-3 col-3"
+            ><small class="small">Service Code</small></a
+          >
+          <p class="text-secondary">
+            ©1997-2019 Netflix-Inc.{i-Od01284192skaASsnv}
+          </p>
+        </div>
+      </section>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
